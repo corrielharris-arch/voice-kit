@@ -7630,5 +7630,513 @@
 {
 "key": "87fe5452",
 "text": "“Your turn to look for them.”"
+},
+{
+"key": "8d343369",
+"text": "Which letter makes this sound?"
+},
+{
+"key": "a507939f",
+"text": "Which letter is missing?"
+},
+{
+"key": "95dd607f",
+"text": "That is m."
+},
+{
+"key": "b5d30583",
+"text": "That is a."
+},
+{
+"key": "b3eed8da",
+"text": "That is t."
+},
+{
+"key": "b6002521",
+"text": "That is s."
+},
+{
+"key": "b3dfce50",
+"text": "That is n."
+},
+{
+"key": "95f0e837",
+"text": "That is u."
+},
+{
+"key": "33f89cb6",
+"text": "That is p."
+},
+{
+"key": "35e756bb",
+"text": "That is i."
+},
+{
+"key": "b5ce8855",
+"text": "That is g."
+},
+{
+"key": "13c6cd8a",
+"text": "That is d."
+},
+{
+"key": "b5e2100d",
+"text": "That is o."
+},
+{
+"key": "33d60a74",
+"text": "That is b."
+},
+{
+"key": "340c246e",
+"text": "That is x."
+},
+{
+"key": "13e4e29e",
+"text": "That is h."
+},
+{
+"key": "35c941a7",
+"text": "That is e."
+},
+{
+"key": "93cc1438",
+"text": "That is f."
+},
+{
+"key": "93fdb104",
+"text": "That is r."
+},
+{
+"key": "15d819d1",
+"text": "That is c."
+},
+{
+"key": "35ebd3e9",
+"text": "That is k."
+},
+{
+"key": "b3f35608",
+"text": "That is v."
+},
+{
+"key": "33da87a2",
+"text": "That is l."
+},
+{
+"key": "15f62ee5",
+"text": "That is w."
+},
+{
+"key": "960efd4b",
+"text": "That is y."
+},
+{
+"key": "13e95fcc",
+"text": "That is j."
+},
+{
+"key": "b4116b1c",
+"text": "That is z."
+},
+{
+"key": "154f1722",
+"text": "That is q u."
+},
+{
+"key": "3b35226c",
+"text": "gum"
+},
+{
+"key": "70b773a8",
+"text": "bat"
+},
+{
+"key": "c9ad5a6b",
+"text": "men"
+},
+{
+"key": "53ae4ba5",
+"text": "beg"
+},
+{
+"key": "1ecd3be6",
+"text": "rub"
+},
+{
+"key": "7e15eb0e",
+"text": "keg"
+},
+{
+"key": "e78dc320",
+"text": "cog"
+},
+{
+"key": "fe8de755",
+"text": "cop"
+},
+{
+"key": "1de2ccf7",
+"text": "wax"
+},
+{
+"key": "4ea9c2ec",
+"text": "yak"
+},
+{
+"key": "ddedc7c2",
+"text": "jab"
+},
+{
+"key": "ead8c181",
+"text": "jig"
+},
+{
+"key": "1fa9fc55",
+"text": "zigzag"
+},
+{
+"key": "2c8dab05",
+"text": "Which one starts like map?"
+},
+{
+"key": "8727bb94",
+"text": "map and mug start the same."
+},
+{
+"key": "df3503f1",
+"text": "Which one starts like log?"
+},
+{
+"key": "99fae59b",
+"text": "log and leaf start the same."
+},
+{
+"key": "dc33a62c",
+"text": "Which one starts like pencil?"
+},
+{
+"key": "7e52cde1",
+"text": "pencil and pen start the same."
+},
+{
+"key": "079f4048",
+"text": "Which one starts like fox?"
+},
+{
+"key": "ddd90015",
+"text": "fox and fan start the same."
+},
+{
+"key": "8ef35f76",
+"text": "Which one starts like pan?"
+},
+{
+"key": "336be5fa",
+"text": "pan and pumpkin start the same."
+},
+{
+"key": "6ca54f92",
+"text": "top and turtle start the same."
+},
+{
+"key": "0dca617c",
+"text": "fox and fish start the same."
+},
+{
+"key": "5185f302",
+"text": "mop and mug start the same."
+},
+{
+"key": "d98ecb1c",
+"text": "Which one starts like banana?"
+},
+{
+"key": "ba01d103",
+"text": "banana and box start the same."
+},
+{
+"key": "09a84e37",
+"text": "Which one starts like bee?"
+},
+{
+"key": "6e9ae03c",
+"text": "bee and box start the same."
+},
+{
+"key": "f13727c4",
+"text": "Which one starts like wig?"
+},
+{
+"key": "dc849812",
+"text": "wig and web start the same."
+},
+{
+"key": "3c44666d",
+"text": "Which one starts like bus?"
+},
+{
+"key": "7346921f",
+"text": "bus and bee start the same."
+},
+{
+"key": "64fee86d",
+"text": "Which one starts like car?"
+},
+{
+"key": "ca4d7f4f",
+"text": "car and cat start the same."
+},
+{
+"key": "b998c666",
+"text": "Which one starts like ten?"
+},
+{
+"key": "70045205",
+"text": "ten and top start the same."
+},
+{
+"key": "b39fa612",
+"text": "Which one starts like butterfly?"
+},
+{
+"key": "51caa49d",
+"text": "butterfly and bed start the same."
+},
+{
+"key": "3865db9f",
+"text": "Which one starts like apple?"
+},
+{
+"key": "acc554f8",
+"text": "apple and ant start the same."
+},
+{
+"key": "f3e5d981",
+"text": "banana and bed start the same."
+},
+{
+"key": "959f5147",
+"text": "Which one starts like pumpkin?"
+},
+{
+"key": "362193e5",
+"text": "pumpkin and pig start the same."
+},
+{
+"key": "5acda80a",
+"text": "Which one starts like hen?"
+},
+{
+"key": "ef18e3d3",
+"text": "hen and hat start the same."
+},
+{
+"key": "913b3ed4",
+"text": "Which one starts like bell?"
+},
+{
+"key": "e139fcb0",
+"text": "bell and bus start the same."
+},
+{
+"key": "089b57de",
+"text": "bee and bed start the same."
+},
+{
+"key": "aeb96d02",
+"text": "Which one starts like mug?"
+},
+{
+"key": "c2eabf09",
+"text": "mug and moon start the same."
+},
+{
+"key": "8b0e6ec7",
+"text": "butterfly and box start the same."
+},
+{
+"key": "6057d2ea",
+"text": "bus and box start the same."
+},
+{
+"key": "bc7539b9",
+"text": "Which one starts like bug?"
+},
+{
+"key": "36b221ce",
+"text": "bug and banana start the same."
+},
+{
+"key": "347fc90d",
+"text": "Which one ends like moon?"
+},
+{
+"key": "4bf3eaad",
+"text": "moon and queen end the same."
+},
+{
+"key": "6d9c382e",
+"text": "Which one ends like rug?"
+},
+{
+"key": "df44fab0",
+"text": "rug and ladybug end the same."
+},
+{
+"key": "efafa953",
+"text": "Which one ends like goat?"
+},
+{
+"key": "c73757e0",
+"text": "goat and ant end the same."
+},
+{
+"key": "79e2d57c",
+"text": "kite and hat end the same."
+},
+{
+"key": "a8969e80",
+"text": "Which one ends like turtle?"
+},
+{
+"key": "9a26c764",
+"text": "turtle and apple end the same."
+},
+{
+"key": "be89222b",
+"text": "hen and pumpkin end the same."
+},
+{
+"key": "1f14549c",
+"text": "sun and watermelon end the same."
+},
+{
+"key": "bcedda7d",
+"text": "map and top end the same."
+},
+{
+"key": "d710cb9b",
+"text": "Which one ends like egg?"
+},
+{
+"key": "bf00b0f7",
+"text": "egg and dog end the same."
+},
+{
+"key": "00cf1ebd",
+"text": "Which one ends like mug?"
+},
+{
+"key": "8d36adf5",
+"text": "mug and rug end the same."
+},
+{
+"key": "8716c23f",
+"text": "rug and egg end the same."
+},
+{
+"key": "95929940",
+"text": "Which one ends like robot?"
+},
+{
+"key": "59c0b727",
+"text": "robot and goat end the same."
+},
+{
+"key": "30af31e3",
+"text": "sun and van end the same."
+},
+{
+"key": "11d9ce6b",
+"text": "Which one ends like ant?"
+},
+{
+"key": "9bf85300",
+"text": "ant and goat end the same."
+},
+{
+"key": "54a0b053",
+"text": "Which one ends like wig?"
+},
+{
+"key": "ccad669e",
+"text": "wig and mug end the same."
+},
+{
+"key": "719b7639",
+"text": "cat and hat end the same."
+},
+{
+"key": "6ac53e20",
+"text": "Which one ends like pumpkin?"
+},
+{
+"key": "3efc0ad1",
+"text": "pumpkin and fan end the same."
+},
+{
+"key": "5db47b15",
+"text": "kite and nest end the same."
+},
+{
+"key": "a5d7b7df",
+"text": "cat and goat end the same."
+},
+{
+"key": "7fa875b8",
+"text": "Which one ends like watermelon?"
+},
+{
+"key": "90b78dd7",
+"text": "watermelon and hen end the same."
+},
+{
+"key": "7d1b288d",
+"text": "watermelon and moon end the same."
+},
+{
+"key": "4845fc4e",
+"text": "map and mop end the same."
+},
+{
+"key": "f5443962",
+"text": "pig and ladybug end the same."
+},
+{
+"key": "9690570c",
+"text": "Which one ends like snake?"
+},
+{
+"key": "a9a254b4",
+"text": "snake and sock end the same."
+},
+{
+"key": "b186527e",
+"text": "Which one ends like tree?"
+},
+{
+"key": "e17d953e",
+"text": "tree and bee end the same."
+},
+{
+"key": "fcca82e2",
+"text": "Which one ends like queen?"
+},
+{
+"key": "40612ecb",
+"text": "queen and van end the same."
+},
+{
+"key": "28b035d5",
+"text": "dog and mug end the same."
+},
+{
+"key": "4c6b78ce",
+"text": "Which one ends like rabbit?"
+},
+{
+"key": "a4fefdcf",
+"text": "rabbit and hat end the same."
 }
 ]
