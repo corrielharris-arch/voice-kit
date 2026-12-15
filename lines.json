@@ -8702,5 +8702,1057 @@
 {
 "key": "c2ac736f",
 "text": "Long words: look for a part you know: a prefix, a root or a Greek part."
+},
+{
+"key": "177f9aba",
+"text": "Find the letter A."
+},
+{
+"key": "42037050",
+"text": "Yes! That is the letter A."
+},
+{
+"key": "decd9124",
+"text": "That is the letter A."
+},
+{
+"key": "2af4acac",
+"text": "Do you have the letter A?"
+},
+{
+"key": "835bfd21",
+"text": "Yes! A pair: big A and little a."
+},
+{
+"key": "d636c458",
+"text": "Tip has a pair: big A and little a."
+},
+{
+"key": "b7f18fe9",
+"text": "Tip asked for the letter A."
+},
+{
+"key": "6dd062f5",
+"text": "Tip asks: do you have the letter A?"
+},
+{
+"key": "c99810a2",
+"text": "You got the letter A."
+},
+{
+"key": "7986f0c5",
+"text": "Find the letter B."
+},
+{
+"key": "2401027f",
+"text": "Yes! That is the letter B."
+},
+{
+"key": "e0cb55b3",
+"text": "That is the letter B."
+},
+{
+"key": "2af6eb43",
+"text": "Do you have the letter B?"
+},
+{
+"key": "8f76ef3b",
+"text": "Yes! A pair: big B and little b."
+},
+{
+"key": "02c2e742",
+"text": "Tip has a pair: big B and little b."
+},
+{
+"key": "95ea9e9e",
+"text": "Tip asked for the letter B."
+},
+{
+"key": "edd7e83a",
+"text": "Tip asks: do you have the letter B?"
+},
+{
+"key": "4b9f990d",
+"text": "You got the letter B."
+},
+{
+"key": "9784e168",
+"text": "Find the letter C."
+},
+{
+"key": "c1fe29a2",
+"text": "Yes! That is the letter C."
+},
+{
+"key": "7ec87cd6",
+"text": "That is the letter C."
+},
+{
+"key": "aaf9f35a",
+"text": "Do you have the letter C?"
+},
+{
+"key": "a7e63805",
+"text": "Yes! A pair: big C and little c."
+},
+{
+"key": "6c239e50",
+"text": "Tip has a pair: big C and little c."
+},
+{
+"key": "b7ed12bb",
+"text": "Tip asked for the letter C."
+},
+{
+"key": "edd5a9a3",
+"text": "Tip asks: do you have the letter C?"
+},
+{
+"key": "499d5750",
+"text": "You got the letter C."
+},
+{
+"key": "f98c3773",
+"text": "Find the letter D."
+},
+{
+"key": "c40f75e9",
+"text": "Yes! That is the letter D."
+},
+{
+"key": "60c60f05",
+"text": "That is the letter D."
+},
+{
+"key": "aafc31f1",
+"text": "Do you have the letter D?"
+},
+{
+"key": "b5b9b33b",
+"text": "Yes! A pair: big D and little d."
+},
+{
+"key": "fe5a1956",
+"text": "Tip has a pair: big D and little d."
+},
+{
+"key": "35e58a50",
+"text": "Tip asked for the letter D."
+},
+{
+"key": "6ddd2ee8",
+"text": "Tip asks: do you have the letter D?"
+},
+{
+"key": "cba4dfbb",
+"text": "You got the letter D."
+},
+{
+"key": "97895e96",
+"text": "Find the letter E."
+},
+{
+"key": "a20d01cc",
+"text": "Yes! That is the letter E."
+},
+{
+"key": "7ec3ffa8",
+"text": "That is the letter E."
+},
+{
+"key": "aafe7088",
+"text": "Do you have the letter E?"
+},
+{
+"key": "cc62c009",
+"text": "Yes! A pair: big E and little e."
+},
+{
+"key": "45e0da50",
+"text": "Tip has a pair: big E and little e."
+},
+{
+"key": "37e7cc0d",
+"text": "Tip asked for the letter E."
+},
+{
+"key": "edda26d1",
+"text": "Tip asks: do you have the letter E?"
+},
+{
+"key": "a9a26b9e",
+"text": "You got the letter E."
+},
+{
+"key": "1990e701",
+"text": "Find the letter F."
+},
+{
+"key": "c40af8bb",
+"text": "Yes! That is the letter F."
+},
+{
+"key": "60c191d7",
+"text": "That is the letter F."
+},
+{
+"key": "ab00af1f",
+"text": "Do you have the letter F?"
+},
+{
+"key": "3fcd0ba3",
+"text": "Yes! A pair: big F and little f."
+},
+{
+"key": "b9bc245a",
+"text": "Tip has a pair: big F and little f."
+},
+{
+"key": "b5e043a2",
+"text": "Tip asked for the letter F."
+},
+{
+"key": "6de1ac16",
+"text": "Tip asks: do you have the letter F?"
+},
+{
+"key": "cba95ce9",
+"text": "You got the letter F."
+},
+{
+"key": "f78e72e4",
+"text": "Find the letter G."
+},
+{
+"key": "a208849e",
+"text": "Yes! That is the letter G."
+},
+{
+"key": "febeb8fa",
+"text": "That is the letter G."
+},
+{
+"key": "2b03b736",
+"text": "Do you have the letter G?"
+},
+{
+"key": "799aabd5",
+"text": "Yes! A pair: big G and little g."
+},
+{
+"key": "746b1698",
+"text": "Tip has a pair: big G and little g."
+},
+{
+"key": "17e31c7f",
+"text": "Tip asked for the letter G."
+},
+{
+"key": "6ddf6d7f",
+"text": "Tip asks: do you have the letter G?"
+},
+{
+"key": "a9a6e8cc",
+"text": "You got the letter G."
+},
+{
+"key": "99962daf",
+"text": "Find the letter H."
+},
+{
+"key": "43f22a55",
+"text": "Yes! That is the letter H."
+},
+{
+"key": "60e42419",
+"text": "That is the letter H."
+},
+{
+"key": "aade1cdd",
+"text": "Do you have the letter H?"
+},
+{
+"key": "62337ea3",
+"text": "Yes! A pair: big H and little h."
+},
+{
+"key": "148c6a06",
+"text": "Tip has a pair: big H and little h."
+},
+{
+"key": "b5dbc674",
+"text": "Tip asked for the letter H."
+},
+{
+"key": "6dbf19d4",
+"text": "Tip asks: do you have the letter H?"
+},
+{
+"key": "cb86caa7",
+"text": "You got the letter H."
+},
+{
+"key": "7793b992",
+"text": "Find the letter I."
+},
+{
+"key": "21efb638",
+"text": "Yes! That is the letter I."
+},
+{
+"key": "fee14b3c",
+"text": "That is the letter I."
+},
+{
+"key": "2ae124f4",
+"text": "Do you have the letter I?"
+},
+{
+"key": "225113e1",
+"text": "Yes! A pair: big I and little i."
+},
+{
+"key": "b444c918",
+"text": "Tip has a pair: big I and little i."
+},
+{
+"key": "97ddd5d1",
+"text": "Tip asked for the letter I."
+},
+{
+"key": "6dbcdb3d",
+"text": "Tip asks: do you have the letter I?"
+},
+{
+"key": "a984568a",
+"text": "You got the letter I."
+},
+{
+"key": "f99b41fd",
+"text": "Find the letter J."
+},
+{
+"key": "c3ece3a7",
+"text": "Yes! That is the letter J."
+},
+{
+"key": "e0dedd6b",
+"text": "That is the letter J."
+},
+{
+"key": "2ae3638b",
+"text": "Do you have the letter J?"
+},
+{
+"key": "d3ca94ab",
+"text": "Yes! A pair: big J and little j."
+},
+{
+"key": "ca6d1d52",
+"text": "Tip has a pair: big J and little j."
+},
+{
+"key": "15d64d66",
+"text": "Tip asked for the letter J."
+},
+{
+"key": "edc46082",
+"text": "Tip asks: do you have the letter J?"
+},
+{
+"key": "4b8c1155",
+"text": "You got the letter J."
+},
+{
+"key": "779836c0",
+"text": "Find the letter K."
+},
+{
+"key": "a1ea6f8a",
+"text": "Yes! That is the letter K."
+},
+{
+"key": "fedcce0e",
+"text": "That is the letter K."
+},
+{
+"key": "2ae5a222",
+"text": "Do you have the letter K?"
+},
+{
+"key": "57e3bcc5",
+"text": "Yes! A pair: big K and little k."
+},
+{
+"key": "0abeeb40",
+"text": "Tip has a pair: big K and little k."
+},
+{
+"key": "37d8c183",
+"text": "Tip asked for the letter K."
+},
+{
+"key": "6dc1586b",
+"text": "Tip asks: do you have the letter K?"
+},
+{
+"key": "29899d38",
+"text": "You got the letter K."
+},
+{
+"key": "f99fbf2b",
+"text": "Find the letter L."
+},
+{
+"key": "a3fbbbd1",
+"text": "Yes! That is the letter L."
+},
+{
+"key": "e0da603d",
+"text": "That is the letter L."
+},
+{
+"key": "2ae7e0b9",
+"text": "Do you have the letter L?"
+},
+{
+"key": "5455002b",
+"text": "Yes! A pair: big L and little l."
+},
+{
+"key": "ae579e16",
+"text": "Tip has a pair: big L and little l."
+},
+{
+"key": "15d1d038",
+"text": "Tip asked for the letter L."
+},
+{
+"key": "edc8ddb0",
+"text": "Tip asks: do you have the letter L?"
+},
+{
+"key": "4b908e83",
+"text": "You got the letter L."
+},
+{
+"key": "179dafce",
+"text": "Find the letter M."
+},
+{
+"key": "c1f9ac74",
+"text": "Yes! That is the letter M."
+},
+{
+"key": "5ed75500",
+"text": "That is the letter M."
+},
+{
+"key": "aaeae8d0",
+"text": "Do you have the letter M?"
+},
+{
+"key": "940cf619",
+"text": "Yes! A pair: big M and little m."
+},
+{
+"key": "8a347fc0",
+"text": "Tip has a pair: big M and little m."
+},
+{
+"key": "37d44455",
+"text": "Tip asked for the letter M."
+},
+{
+"key": "edc69f19",
+"text": "Tip asks: do you have the letter M?"
+},
+{
+"key": "298e1a66",
+"text": "You got the letter M."
+},
+{
+"key": "79a505d9",
+"text": "Find the letter N."
+},
+{
+"key": "43f6a783",
+"text": "Yes! That is the letter N."
+},
+{
+"key": "80d54bef",
+"text": "That is the letter N."
+},
+{
+"key": "aaed2767",
+"text": "Do you have the letter N?"
+},
+{
+"key": "1ddb1063",
+"text": "Yes! A pair: big N and little n."
+},
+{
+"key": "58b13b1a",
+"text": "Tip has a pair: big N and little n."
+},
+{
+"key": "95cc898a",
+"text": "Tip asked for the letter N."
+},
+{
+"key": "6dce245e",
+"text": "Tip asks: do you have the letter N?"
+},
+{
+"key": "ab95a2d1",
+"text": "You got the letter N."
+},
+{
+"key": "17a22cfc",
+"text": "Find the letter O."
+},
+{
+"key": "21f43366",
+"text": "Yes! That is the letter O."
+},
+{
+"key": "5ed2d7d2",
+"text": "That is the letter O."
+},
+{
+"key": "aaef65fe",
+"text": "Do you have the letter O?"
+},
+{
+"key": "7e1823f5",
+"text": "Yes! A pair: big O and little o."
+},
+{
+"key": "f89d3758",
+"text": "Tip has a pair: big O and little o."
+},
+{
+"key": "b7cefda7",
+"text": "Tip asked for the letter O."
+},
+{
+"key": "6dcbe5c7",
+"text": "Tip asks: do you have the letter O?"
+},
+{
+"key": "c9939374",
+"text": "You got the letter O."
+},
+{
+"key": "195acd07",
+"text": "Find the letter P."
+},
+{
+"key": "a42d589d",
+"text": "Yes! That is the letter P."
+},
+{
+"key": "e0a8c371",
+"text": "That is the letter P."
+},
+{
+"key": "aaca9525",
+"text": "Do you have the letter P?"
+},
+{
+"key": "5afcffa3",
+"text": "Yes! A pair: big P and little p."
+},
+{
+"key": "952096e6",
+"text": "Tip has a pair: big P and little p."
+},
+{
+"key": "3617271c",
+"text": "Tip asked for the letter P."
+},
+{
+"key": "6dab921c",
+"text": "Tip asks: do you have the letter P?"
+},
+{
+"key": "4bc22b4f",
+"text": "You got the letter P."
+},
+{
+"key": "f75858ea",
+"text": "Find the letter Q."
+},
+{
+"key": "a22b16e0",
+"text": "Yes! That is the letter Q."
+},
+{
+"key": "7ea5ea94",
+"text": "That is the letter Q."
+},
+{
+"key": "aaccd3bc",
+"text": "Do you have the letter Q?"
+},
+{
+"key": "1da9da81",
+"text": "Yes! A pair: big Q and little q."
+},
+{
+"key": "97f7db18",
+"text": "Tip has a pair: big Q and little q."
+},
+{
+"key": "18193679",
+"text": "Tip asked for the letter Q."
+},
+{
+"key": "eda88a05",
+"text": "Tip asks: do you have the letter Q?"
+},
+{
+"key": "29bfb732",
+"text": "You got the letter Q."
+},
+{
+"key": "195f4a35",
+"text": "Find the letter R."
+},
+{
+"key": "4428444f",
+"text": "Yes! That is the letter R."
+},
+{
+"key": "80a3af23",
+"text": "That is the letter R."
+},
+{
+"key": "aacf1253",
+"text": "Do you have the letter R?"
+},
+{
+"key": "1a79263b",
+"text": "Yes! A pair: big R and little r."
+},
+{
+"key": "93552c82",
+"text": "Tip has a pair: big R and little r."
+},
+{
+"key": "b611e06e",
+"text": "Tip asked for the letter R."
+},
+{
+"key": "6db00f4a",
+"text": "Tip asks: do you have the letter R?"
+},
+{
+"key": "abc73f9d",
+"text": "You got the letter R."
+},
+{
+"key": "f75cd618",
+"text": "Find the letter S."
+},
+{
+"key": "2225d032",
+"text": "Yes! That is the letter S."
+},
+{
+"key": "5ea13b06",
+"text": "That is the letter S."
+},
+{
+"key": "2ad21a6a",
+"text": "Do you have the letter S?"
+},
+{
+"key": "d14fb465",
+"text": "Yes! A pair: big S and little s."
+},
+{
+"key": "9469da90",
+"text": "Tip has a pair: big S and little s."
+},
+{
+"key": "1814b94b",
+"text": "Tip asked for the letter S."
+},
+{
+"key": "6dadd0b3",
+"text": "Tip asks: do you have the letter S?"
+},
+{
+"key": "a9c4fde0",
+"text": "You got the letter S."
+},
+{
+"key": "996490e3",
+"text": "Find the letter T."
+},
+{
+"key": "24371c79",
+"text": "Yes! That is the letter T."
+},
+{
+"key": "009e6875",
+"text": "That is the letter T."
+},
+{
+"key": "2ad45901",
+"text": "Do you have the letter T?"
+},
+{
+"key": "ddffef7b",
+"text": "Yes! A pair: big T and little t."
+},
+{
+"key": "27c395b6",
+"text": "Tip has a pair: big T and little t."
+},
+{
+"key": "960d30e0",
+"text": "Tip asked for the letter T."
+},
+{
+"key": "edb555f8",
+"text": "Tip asks: do you have the letter T?"
+},
+{
+"key": "2bcc864b",
+"text": "You got the letter T."
+},
+{
+"key": "77621cc6",
+"text": "Find the letter U."
+},
+{
+"key": "42350d1c",
+"text": "Yes! That is the letter U."
+},
+{
+"key": "de9bf458",
+"text": "That is the letter U."
+},
+{
+"key": "2ad69798",
+"text": "Do you have the letter U?"
+},
+{
+"key": "5cf50549",
+"text": "Yes! A pair: big U and little u."
+},
+{
+"key": "d0e31150",
+"text": "Tip has a pair: big U and little u."
+},
+{
+"key": "980f729d",
+"text": "Tip asked for the letter U."
+},
+{
+"key": "edb31761",
+"text": "Tip asks: do you have the letter U?"
+},
+{
+"key": "c9c9ad6e",
+"text": "You got the letter U."
+},
+{
+"key": "f969a531",
+"text": "Find the letter V."
+},
+{
+"key": "24329f4b",
+"text": "Yes! That is the letter V."
+},
+{
+"key": "0099eb47",
+"text": "That is the letter V."
+},
+{
+"key": "aad99faf",
+"text": "Do you have the letter V?"
+},
+{
+"key": "018e2263",
+"text": "Yes! A pair: big V and little v."
+},
+{
+"key": "540a01ba",
+"text": "Tip has a pair: big V and little v."
+},
+{
+"key": "1607ea32",
+"text": "Tip asked for the letter V."
+},
+{
+"key": "edb9d326",
+"text": "Tip asks: do you have the letter V?"
+},
+{
+"key": "2bd10379",
+"text": "You got the letter V."
+},
+{
+"key": "9766cc54",
+"text": "Find the letter W."
+},
+{
+"key": "c22fc66e",
+"text": "Yes! That is the letter W."
+},
+{
+"key": "de97772a",
+"text": "That is the letter W."
+},
+{
+"key": "aadbde46",
+"text": "Do you have the letter W?"
+},
+{
+"key": "7ead1a55",
+"text": "Yes! A pair: big W and little w."
+},
+{
+"key": "f166b858",
+"text": "Tip has a pair: big W and little w."
+},
+{
+"key": "380a5e4f",
+"text": "Tip asked for the letter W."
+},
+{
+"key": "edb7948f",
+"text": "Tip asks: do you have the letter W?"
+},
+{
+"key": "49cef41c",
+"text": "You got the letter W."
+},
+{
+"key": "f96e225f",
+"text": "Find the letter X."
+},
+{
+"key": "a419d0e5",
+"text": "Yes! That is the letter X."
+},
+{
+"key": "00bc7d89",
+"text": "That is the letter X."
+},
+{
+"key": "aab70d6d",
+"text": "Do you have the letter X?"
+},
+{
+"key": "e350d323",
+"text": "Yes! A pair: big X and little x."
+},
+{
+"key": "71a18dc6",
+"text": "Tip has a pair: big X and little x."
+},
+{
+"key": "16036d04",
+"text": "Tip asked for the letter X."
+},
+{
+"key": "ed9740e4",
+"text": "Tip asks: do you have the letter X?"
+},
+{
+"key": "2bae7137",
+"text": "You got the letter X."
+},
+{
+"key": "176c1302",
+"text": "Find the letter Y."
+},
+{
+"key": "4216f808",
+"text": "Yes! That is the letter Y."
+},
+{
+"key": "deba096c",
+"text": "That is the letter Y."
+},
+{
+"key": "aab94c04",
+"text": "Do you have the letter Y?"
+},
+{
+"key": "ab404141",
+"text": "Yes! A pair: big Y and little y."
+},
+{
+"key": "1e400398",
+"text": "Tip has a pair: big Y and little y."
+},
+{
+"key": "3805e121",
+"text": "Tip asked for the letter Y."
+},
+{
+"key": "ed95024d",
+"text": "Tip asks: do you have the letter Y?"
+},
+{
+"key": "49ac61da",
+"text": "You got the letter Y."
+},
+{
+"key": "99739b6d",
+"text": "Find the letter Z."
+},
+{
+"key": "24148a37",
+"text": "Yes! That is the letter Z."
+},
+{
+"key": "80b736db",
+"text": "That is the letter Z."
+},
+{
+"key": "aabb8a9b",
+"text": "Do you have the letter Z?"
+},
+{
+"key": "1eb6884b",
+"text": "Yes! A pair: big Z and little z."
+},
+{
+"key": "69fd3eb2",
+"text": "Tip has a pair: big Z and little z."
+},
+{
+"key": "b5fe58b6",
+"text": "Tip asked for the letter Z."
+},
+{
+"key": "6d9c8792",
+"text": "Tip asks: do you have the letter Z?"
+},
+{
+"key": "abb3b7e5",
+"text": "You got the letter Z."
+},
+{
+"key": "cb007146",
+"text": "Your turn. Tap a card. Ask Tip for its partner."
+},
+{
+"key": "661e01ac",
+"text": "Go fish! Tap Go fish to take a card."
+},
+{
+"key": "52f50d17",
+"text": "Tap it, or tap Go fish."
+},
+{
+"key": "9dda0ac7",
+"text": "Go fish, Tip!"
+},
+{
+"key": "e168ac04",
+"text": "Tip got a pair!"
+},
+{
+"key": "f1b130ab",
+"text": "A pair!"
+},
+{
+"key": "608748cc",
+"text": "Tip does not have it. The pond is empty."
+},
+{
+"key": "92b85d7b",
+"text": "Thank you!"
+},
+{
+"key": "6ec50644",
+"text": "Look again."
+},
+{
+"key": "e9089e9c",
+"text": "Try again."
+},
+{
+"key": "b7d4690b",
+"text": "Great game!"
+},
+{
+"key": "3f188b12",
+"text": "You made 0 pairs."
+},
+{
+"key": "11b13adf",
+"text": "Tip made 0."
+},
+{
+"key": "c52f2f24",
+"text": "You made 1 pair."
+},
+{
+"key": "2faf2b82",
+"text": "Tip made 1."
+},
+{
+"key": "8944a5d4",
+"text": "You made 2 pairs."
+},
+{
+"key": "b1b6b3ed",
+"text": "Tip made 2."
+},
+{
+"key": "161037c1",
+"text": "You made 3 pairs."
+},
+{
+"key": "2fb3a8b0",
+"text": "Tip made 3."
+},
+{
+"key": "aab3538e",
+"text": "You made 4 pairs."
+},
+{
+"key": "b1bb311b",
+"text": "Tip made 4."
+},
+{
+"key": "1fc0d3e3",
+"text": "You made 5 pairs."
+},
+{
+"key": "8fb8bcfe",
+"text": "Tip made 5."
+},
+{
+"key": "959c7100",
+"text": "You made 6 pairs."
+},
+{
+"key": "31c077c9",
+"text": "Tip made 6."
+},
+{
+"key": "f9eb743d",
+"text": "You made 7 pairs."
+},
+{
+"key": "0fbe03ac",
+"text": "Tip made 7."
+},
+{
+"key": "1cfc2efa",
+"text": "You made 8 pairs."
+},
+{
+"key": "319de587",
+"text": "Tip made 8."
 }
 ]
