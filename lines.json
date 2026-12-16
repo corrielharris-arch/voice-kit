@@ -9754,5 +9754,69 @@
 {
 "key": "319de587",
 "text": "Tip made 8."
+},
+{
+"key": "c6fa17cc",
+"text": "thuh",
+"ipa": "ðə"
+},
+{
+"key": "5b4330e8",
+"text": "uh",
+"ipa": "ə"
+},
+{
+"key": "0f06c308",
+"text": "read, said like red",
+"say": "read",
+"ipa": "ɹɛd"
+},
+{
+"key": "39a81d6d",
+"text": "read, said like reed",
+"say": "read",
+"ipa": "ɹiːd"
+},
+{
+"key": "05db09d6",
+"text": "live, said like liv",
+"say": "live",
+"ipa": "lɪv"
+},
+{
+"key": "82bd9afc",
+"text": "lives, said like livs",
+"say": "lives",
+"ipa": "lɪvz"
+},
+{
+"key": "63e642b2",
+"text": "wind, the air that blows",
+"say": "wind",
+"ipa": "wɪnd"
+},
+{
+"key": "c3b170fd",
+"text": "tear, said like tair",
+"say": "tear",
+"ipa": "tɛɹ"
+},
+{
+"key": "51d4a565",
+"text": "close, said like klohss",
+"say": "close",
+"ipa": "kloʊs"
+},
+{
+"key": "274d1408",
+"text": "bow, said like boh",
+"say": "bow",
+"ipa": "boʊ"
+},
+{
+"key": "5c15cc3a",
+"text": "bows, said like bowz",
+"say": "bows",
+"ipa": "baʊz"
 }
 ]

@@ -43,8 +43,11 @@ headers = {'Ocp-Apim-Subscription-Key': a.key, 'Content-Type': 'application/ssml
            'X-Microsoft-OutputFormat': 'audio-24khz-48kbitrate-mono-mp3', 'User-Agent': 'book-explorers-voice'}
 pause = 0 if a.fast else 3.2          # the free tier allows 20 requests a minute
 
-def ssml(text):
-    body = f"<prosody rate='{a.rate}'>{escape(text)}</prosody>"
+def ssml(x):
+    # A line may give 'ipa' to fix how a lone word is said, e.g. the word "the" said as "thuh", not "thee".
+    # 'say' (optional) is the word inside the phoneme tag when the line's text is only a label, such as "read, said like red".
+    say = f"<phoneme alphabet='ipa' ph='{escape(x['ipa'])}'>{escape(x.get('say', x['text']))}</phoneme>" if x.get('ipa') else escape(x['text'])
+    body = f"<prosody rate='{a.rate}'>{say}</prosody>"
     if a.style and a.style != 'none':
         body = f"<mstts:express-as style='{a.style}'>{body}</mstts:express-as>"
     return (f"<speak version='1.0' xmlns='http://www.w3.org/2001/10/synthesis' xmlns:mstts='https://www.w3.org/2001/mstts' "
@@ -60,7 +63,7 @@ for n, x in enumerate(todo, 1):
     path = os.path.join(a.out, x['key'] + '.mp3')
     for attempt in range(5):
         try:
-            req = urllib.request.Request(url, data=ssml(x['text']), headers=headers, method='POST')
+            req = urllib.request.Request(url, data=ssml(x), headers=headers, method='POST')
             with urllib.request.urlopen(req, timeout=30) as r: audio = r.read()
             if len(audio) < 200: raise ValueError('empty audio')
             open(path + '.part', 'wb').write(audio); os.replace(path + '.part', path); made += 1
