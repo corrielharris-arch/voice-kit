@@ -45,7 +45,8 @@ pause = 0 if a.fast else 3.2          # the free tier allows 20 requests a minut
 
 def ssml(x):
     # A line may give 'ipa' to fix how a lone word is said, e.g. the word "the" said as "thuh", not "thee".
-    say = f"<phoneme alphabet='ipa' ph='{escape(x['ipa'])}'>{escape(x['text'])}</phoneme>" if x.get('ipa') else escape(x['text'])
+    # 'say' (optional) is the word inside the phoneme tag when the line's text is only a label, such as "read, said like red".
+    say = f"<phoneme alphabet='ipa' ph='{escape(x['ipa'])}'>{escape(x.get('say', x['text']))}</phoneme>" if x.get('ipa') else escape(x['text'])
     body = f"<prosody rate='{a.rate}'>{say}</prosody>"
     if a.style and a.style != 'none':
         body = f"<mstts:express-as style='{a.style}'>{body}</mstts:express-as>"
