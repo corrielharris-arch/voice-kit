@@ -8222,5 +8222,485 @@
 {
 "key": "683af69a",
 "text": "hi"
+},
+{
+"key": "c28111f8",
+"text": "Vowels: a, e, i, o and u are vowels. Every word needs a vowel (mat)."
+},
+{
+"key": "f6b8a5f3",
+"text": "Closed syllable: a consonant comes after the vowel, so the vowel is short (sun)."
+},
+{
+"key": "136a8591",
+"text": "Closed syllable: in pig, g closes in the i, so i says its short sound."
+},
+{
+"key": "3abbb9c4",
+"text": "Letter x: x says two sounds, k s (box, fox). Map x in two boxes."
+},
+{
+"key": "58df4b33",
+"text": "Closed syllable: in hen, n closes in the e, so e says its short sound."
+},
+{
+"key": "f6680309",
+"text": "Closed syllable: one vowel, then a consonant: the vowel is short (fun)."
+},
+{
+"key": "bd045a16",
+"text": "c or k: k goes before e or i (kid). c goes before a, o, u (cat, cup)."
+},
+{
+"key": "db86dafc",
+"text": "Consonants: all the letters that are not vowels (v, l, w, t)."
+},
+{
+"key": "691639ab",
+"text": "Letter y: at the start of a word, y is a consonant (yes, yap)."
+},
+{
+"key": "38cb2d04",
+"text": "q and u stick together: q always has a u after it (quiz, quit)."
+},
+{
+"key": "a708cb98",
+"text": "Blend: two consonants side by side each keep their own sound (nest, hand)."
+},
+{
+"key": "9e05690b",
+"text": "Blend: say each sound, then blend fast. Don't drop a sound (frog, flag)."
+},
+{
+"key": "9705b3e4",
+"text": "Blend: keep every consonant sound (slip, not sip; crab, not cab)."
+},
+{
+"key": "898cd812",
+"text": "FLOSS rule: after a short vowel, f, l, s and z double at the end (puff, bell, kiss, buzz)."
+},
+{
+"key": "038abf7d",
+"text": "ck rule: right after a short vowel, k at the end is spelled ck (duck, sock, back)."
+},
+{
+"key": "d1ba39ad",
+"text": "Digraph: two letters make one sound. sh says sh (ship, fish)."
+},
+{
+"key": "0fcae04b",
+"text": "Digraph: ch is two letters, one sound (chip, much, bench)."
+},
+{
+"key": "3f3e6acb",
+"text": "Digraph th: tongue between the teeth. In this and that, th buzzes (voice on)."
+},
+{
+"key": "3e79d6f8",
+"text": "Digraph th: in thin and bath, th has no buzz (voice off)."
+},
+{
+"key": "a4ffac7f",
+"text": "ng: two letters, one sound, made at the back of the mouth (ring, sing, long)."
+},
+{
+"key": "a3bf12d3",
+"text": "Silent e syllable: vowel, consonant, e. The e is silent, and the a usually says its name (cake, plate)."
+},
+{
+"key": "336331cc",
+"text": "Silent e: compare tap with tape, and can with cane. The e makes the a say its name."
+},
+{
+"key": "3d5a6094",
+"text": "Silent e syllable: the e is silent, and the i says its name (kite, pine). Compare kit with kite."
+},
+{
+"key": "184eeaa8",
+"text": "Blend: keep every consonant sound (splash, sprint). In shr, sh is one sound (shrine)."
+},
+{
+"key": "5a559f19",
+"text": "Silent e syllable: the e is silent, and the o says its name (note, bone). Compare hop with hope."
+},
+{
+"key": "10e67bec",
+"text": "Blend: in thr, th is one sound (throne). In squ, qu is two sounds, k w (squid)."
+},
+{
+"key": "853d7e11",
+"text": "Silent e: u_e can say yū, two sounds (cube, cute, mule)."
+},
+{
+"key": "0c62295f",
+"text": "Silent e: u_e can also say long u (June, flute, tune). Try both sounds; pick the real word."
+},
+{
+"key": "51643c87",
+"text": "Closed or silent e? No e: the vowel is short (cap). Vowel, consonant, e: it says its name (cape)."
+},
+{
+"key": "4bf9cf58",
+"text": "Silent e syllable: vowel, consonant, e. The e is silent; the vowel usually says its name."
+},
+{
+"key": "cc847a52",
+"text": "Silent e syllable: vowel, consonant, e. The e is silent, and the vowel usually says its name (cake, kite, rope)."
+},
+{
+"key": "1edcda3a",
+"text": "Vowel team: two letters make one vowel sound. ai comes in the middle (rain). ay comes at the end (play)."
+},
+{
+"key": "88b3a35f",
+"text": "Vowel team: ee and ea both say long e (feet, team). Learn which words use which."
+},
+{
+"key": "a98ff75e",
+"text": "Open syllable: the vowel is at the end, so it says its name (go, no, so). Compare go with got, and no with not."
+},
+{
+"key": "a568d6cb",
+"text": "Y as a vowel: at the end of a one-syllable word, y says long i (my, sky, fly)."
+},
+{
+"key": "1def4584",
+"text": "Open syllable: she ends with e, so e says its name (she, he, me, we)."
+},
+{
+"key": "a6ee13e4",
+"text": "Vowel team: ou and ow can say ow (out, cow). ow can also say long o (snow). Try both."
+},
+{
+"key": "13e78168",
+"text": "Vowel team: oi comes in the middle (coin). oy comes at the end (boy)."
+},
+{
+"key": "b02da6ad",
+"text": "Vowel team: au comes in the middle (haul). aw comes at the end (saw). In all, a says aw (ball)."
+},
+{
+"key": "70d3696a",
+"text": "Vowel team: two or three letters work together to make one vowel sound (rain, boat, night)."
+},
+{
+"key": "fc0556a1",
+"text": "Bossy r: an r after a vowel changes its sound. ar says ar (car, farm, star)."
+},
+{
+"key": "04510ff6",
+"text": "Bossy r syllable: the vowel and the r stay together in one box (start, smart, sharp)."
+},
+{
+"key": "e6cf47ea",
+"text": "Bossy r: or says or (for, corn, storm)."
+},
+{
+"key": "436fe056",
+"text": "Bossy r: er says er (her, fern, perch)."
+},
+{
+"key": "dd195bd3",
+"text": "Bossy r: ir says er too (bird, first, stir)."
+},
+{
+"key": "b4672212",
+"text": "Bossy r: ur says er too (fur, turn, surf). er, ir and ur sound the same."
+},
+{
+"key": "aa82a257",
+"text": "Open syllable: I is one letter, and it says its name. Always write I as a capital."
+},
+{
+"key": "bb68bead",
+"text": "Spelling er: er, ir and ur sound the same. Learn which one each word uses (her, shirt, fur)."
+},
+{
+"key": "f8b05910",
+"text": "Bossy r: ar says ar (park); or says or (pork). Swap the vowel, change the word."
+},
+{
+"key": "65f8c470",
+"text": "Bossy r syllable: a vowel and r make a new sound (car, corn, her, bird, fur)."
+},
+{
+"key": "d3cdd93a",
+"text": "Bossy r: or, ore and oar all say or (corn, more, roar)."
+},
+{
+"key": "050cf6f5",
+"text": "Bossy r: air and are both say air (chair, share)."
+},
+{
+"key": "73fd0cef",
+"text": "Bossy r: ear and eer both say ear (hear, deer)."
+},
+{
+"key": "985229c1",
+"text": "nk: the n says ng, then k says k (pink, bank, skunk). Two sounds, two boxes."
+},
+{
+"key": "f6173624",
+"text": "Digraphs: wh says w (whale). ph says f (phone). Two letters, one sound."
+},
+{
+"key": "749e7ab3",
+"text": "Silent letters: in kn the k is silent (knot). In wr the w is silent (wrap)."
+},
+{
+"key": "317c4da2",
+"text": "tch and dge: right after a short vowel, ch is tch (catch) and j is dge (edge)."
+},
+{
+"key": "f5586470",
+"text": "Soft c: c says s before e, i or y (rice, cent, city)."
+},
+{
+"key": "efd3c187",
+"text": "Soft g: g often says j before e, i or y (gem, cage). Rule breakers: get, girl."
+},
+{
+"key": "50b9fd70",
+"text": "Few English words end in j or v. We write dge or ge (edge, cage) and ve (have)."
+},
+{
+"key": "e5b09aef",
+"text": "After w, ar often says or (warm), and or often says er (worm)."
+},
+{
+"key": "93cc3a9f",
+"text": "our says our (sour, flour). oor says or (door, floor)."
+},
+{
+"key": "cf753c1c",
+"text": "ear can say air (bear, pear) or eer (near). Try both; pick the real word."
+},
+{
+"key": "b85a1cee",
+"text": "-es rule: add -es after s, x, z, sh or ch. It adds a beat (boxes, dishes)."
+},
+{
+"key": "0a0cb935",
+"text": "-ed can say t (packed) or d (played). The base word stays the same."
+},
+{
+"key": "8724c657",
+"text": "-ed says id after t or d, and it adds a beat (planted, landed)."
+},
+{
+"key": "6832ac77",
+"text": "-ing adds a beat. Read the base word, then add -ing (fish, fishing)."
+},
+{
+"key": "73bf7878",
+"text": "Few English words end in i or u, so we write ie (pie) and ue or ew (blue, few)."
+},
+{
+"key": "dc062cb0",
+"text": "Doubling rule: 1 syllable, 1 short vowel, 1 last consonant: double it (hopping). Not w, x or y."
+},
+{
+"key": "b692ea38",
+"text": "Endings: find the base word first, then read the ending (jumped, landed, hopping)."
+},
+{
+"key": "22b3a607",
+"text": "Compound word: two small words make one big word. Read each, then blend (sun / set)."
+},
+{
+"key": "3d30071f",
+"text": "Closed syllables: two consonants in the middle? Try splitting between them (rab / bit)."
+},
+{
+"key": "4fdb3a5e",
+"text": "Closed syllables: try splitting between two different consonants too (nap / kin). Keep digraphs together."
+},
+{
+"key": "9b7feee7",
+"text": "Open syllable: one consonant in the middle? Split before it. The first vowel says its name (ro / bot)."
+},
+{
+"key": "8fde2e3a",
+"text": "Flex: if the open split is not a word, split after the consonant and try a short vowel (cam / el)."
+},
+{
+"key": "c9d874bc",
+"text": "Silent e syllable: vowel, consonant, e. The vowel usually says its name (cup / cake)."
+},
+{
+"key": "536c5eb4",
+"text": "Vowel team syllable: keep the team together (rain  bow, sea  gull)."
+},
+{
+"key": "44b948b1",
+"text": "Bossy r syllable: keep the vowel and the r together (gar  den, cor  ner)."
+},
+{
+"key": "e7d83d7b",
+"text": "Consonant-le syllable: count back three letters and split (lit  tle, tur  tle)."
+},
+{
+"key": "7d00c1aa",
+"text": "Six syllable types: closed, open, silent e, vowel team, bossy r and consonant-le."
+},
+{
+"key": "b110773b",
+"text": "Prefix un-: un- means not or undo. Cover it, read the base word, add it back (unlock)."
+},
+{
+"key": "3e5a1800",
+"text": "Prefix re-: re- means again (repaint). re is an open syllable, so the e says its name."
+},
+{
+"key": "a60bf709",
+"text": "Prefixes dis- and mis-: dis- means not (dislike); mis- means wrongly (misplace)."
+},
+{
+"key": "d02a158f",
+"text": "Suffixes -ful and -less: -ful means full of (helpful); -less means without (spotless)."
+},
+{
+"key": "804a4e27",
+"text": "Suffixes -ly and -ness: -ly tells how (softly); -ness names a thing (darkness)."
+},
+{
+"key": "d340a079",
+"text": "Adding -er and -est: double (bigger), drop e (larger), or change y to i (funniest)."
+},
+{
+"key": "b9b3eb7c",
+"text": "Suffix -y: rain, rainy. The same rules apply: double (muddy), drop e (shiny)."
+},
+{
+"key": "91cc4653",
+"text": "Schwa: in a weak beat, a vowel can say a quick uh (a-BOUT, a-WAY)."
+},
+{
+"key": "e48fe3da",
+"text": "Three syllables: tap the beats, find the vowels, split, then read each part (fan  tas  tic)."
+},
+{
+"key": "a6eb4e2b",
+"text": "Find the parts: prefix, base word, suffix. Read the base first (un + pack + ed)."
+},
+{
+"key": "896c7156",
+"text": "Contractions: the apostrophe stands for missing letters (can not, can't). won't means will not."
+},
+{
+"key": "54cc9bc1",
+"text": "Contractions: two words become one (I am, I'm). let's means let us."
+},
+{
+"key": "9da6e801",
+"text": "Possessive 's: dog's means it belongs to a dog. dogs means more than one. it's means it is."
+},
+{
+"key": "bde9b79f",
+"text": "y to i: change y to i before -es or -ed (cry, cried), but keep it before -ing (crying). A vowel before y keeps it (played)."
+},
+{
+"key": "fb7336f8",
+"text": "f to v: some words change f or fe to v before -es (leaf, leaves; knife, knives). Not all do: roofs, cliffs."
+},
+{
+"key": "2f4757a2",
+"text": "Two sounds: ea can say ee (read) or e (head); ch can say k (school). Try one, then the other."
+},
+{
+"key": "03775cc3",
+"text": "ie and ey: ie says ee in field but ie in pie. ey says ee in key but ay in they."
+},
+{
+"key": "05b103bf",
+"text": "eigh and ei can spell ay (eight, weigh, vein). eigh is four letters but one sound."
+},
+{
+"key": "76a9d916",
+"text": "augh and ough can say aw (caught, bought). Some accents say o."
+},
+{
+"key": "a32e28c3",
+"text": "Long words: look for an apostrophe, an ending or a new vowel spelling."
+},
+{
+"key": "67d5ebf6",
+"text": "Chunk -tion: at the end of a word, -tion says shun (station, action)."
+},
+{
+"key": "739c0211",
+"text": "Chunk -sion: -sion says shun (mission) or zhun (vision). It is a clue, not a rule."
+},
+{
+"key": "0fde7560",
+"text": "Chunk -ture: -ture says cher (picture, nature)."
+},
+{
+"key": "213d7a56",
+"text": "Suffix -ous: -ous says us and often means full of (joyous, famous)."
+},
+{
+"key": "d7472db6",
+"text": "Suffix -ment: box -ment, read the base word, then add it back (payment)."
+},
+{
+"key": "b02fd21c",
+"text": "Doubling in longer words: double the last consonant when the last beat is strong (begin, beginning). -able often means can be."
+},
+{
+"key": "ddc182f0",
+"text": "Weak endings: in a weak beat the vowel relaxes (lemon, pencil). Read the spelling, then say the word you know."
+},
+{
+"key": "c1d4b4cb",
+"text": "ou and ough: ou can say u (young). For ough, try uf, oa or oo (tough)."
+},
+{
+"key": "89d487e3",
+"text": "ear can say er (earth, learn). Weak final -or and -ar can say er (doctor, dollar)."
+},
+{
+"key": "fd23f4a4",
+"text": "Long words: look for an ending you know: -tion, -sion, -ture, -ous, -ment, -able."
+},
+{
+"key": "b0f50475",
+"text": "Prefix pre- means before: box pre-, then read the base word (preview)."
+},
+{
+"key": "0675cbb9",
+"text": "Prefixes in-, im-, non- can mean not (invisible, impolite). Before b, m or p, in- often becomes im-."
+},
+{
+"key": "ac4849c2",
+"text": "Prefixes over- and under-: box the prefix, read the base word, then put them together."
+},
+{
+"key": "902aa349",
+"text": "Prefixes mid- and sub-: mid- means middle (midday); sub- means under (subway)."
+},
+{
+"key": "55056770",
+"text": "Root port means carry. trans- means across, ex- out, im- in (transport, export, import)."
+},
+{
+"key": "28b33631",
+"text": "Root spect means look (inspect, spectator). Parts are clues, not formulas."
+},
+{
+"key": "2462fd77",
+"text": "Root struct means build (construct). con- means together."
+},
+{
+"key": "2c25dd44",
+"text": "Roots rupt (break) and tract (pull): erupt, tractor. Box any prefix first."
+},
+{
+"key": "bfbf5b7c",
+"text": "Greek parts: tele (far), photo (light), scope (look). Box each part and say what it means."
+},
+{
+"key": "c2ac736f",
+"text": "Long words: look for a part you know: a prefix, a root or a Greek part."
 }
 ]
